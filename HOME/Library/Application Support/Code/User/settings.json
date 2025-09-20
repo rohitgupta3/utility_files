@@ -1,0 +1,12 @@
+{
+    "workbench.colorTheme": "Default Light+",
+    "editor.minimap.enabled": false,
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    "editor.formatOnSave": true,
+    "files.exclude": {
+        "**/.venv": true,
+        "**/__pycache__": true,
+    }
+}
