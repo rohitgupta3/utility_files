@@ -76,6 +76,9 @@ source $ZSH/oh-my-zsh.sh
 
 ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=5'
 
+# Execute history immediately with history expansion commands like `!vim`
+unsetopt HIST_VERIFY
+
 # User configuration
 
 # export MANPATH="/usr/local/man:$MANPATH"
