@@ -74,10 +74,8 @@ plugins=(git zsh-autosuggestions)
 
 source $ZSH/oh-my-zsh.sh
 
-ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=5'
 # ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=5'
 # ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=60'
-# Below looks ok
 ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#50493e,bold"
 
 # Execute history immediately with history expansion commands like `!vim`
@@ -111,3 +109,19 @@ unsetopt HIST_VERIFY
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
+#
+
+# Git aliases
+alias clean='git qci "clean"'
+alias wip='git qci "wip"'
+alias fix='git qci "fix"'
+
+alias rm='rm -i'
+
+alias ku='kubectl'
+
+# I don't think I used to do this:
+# export PYTHONPATH=dist/codegen/python:python:$PYTHONPATH
+export PYTHONPATH=/home/rohitgupta/tandem/python:/home/rohitgupta/tandem/dist/codegen/python
+
+export AWS_DEFAULT_REGION=us-east-1
